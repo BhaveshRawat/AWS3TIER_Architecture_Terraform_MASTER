@@ -156,10 +156,3 @@ aws ec2 delete-key-pair --key-name pswain --region ap-south-1
 - [ ] Add Auto Scaling, `outputs.tf`, AMI lookup and remote state
 - [ ] Add CI checks with GitHub Actions
 
-## 🙏 Credits
-
-The Terraform configuration is based on work by [Ranjit Kumar Swain](https://github.com/ranjit4github).
-
-## 👨‍💻 Maintainer
-
-**Bhavesh Rawat**, AWS Cloud Engineer · [GitHub](https://github.com/BhaveshRawat)
